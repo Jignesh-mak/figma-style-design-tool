@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Environment / virtual env
+.venv/
+.env
+
+# Dependency folders (future-proof)
+node_modules/
+
+# Logs
+*.log
