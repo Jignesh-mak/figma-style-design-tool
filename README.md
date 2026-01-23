@@ -1,4 +1,4 @@
-# 🎨 Visual Design Editor (Figma-Style Tool)
+# 🎨 Figma-Style Tool
 
 A **browser-based visual design editor** inspired by Figma, built using **HTML, CSS, and Vanilla JavaScript**.  
 This project demonstrates strong fundamentals in **DOM manipulation, state management, user interactions, and problem-solving**.
@@ -7,7 +7,7 @@ This project demonstrates strong fundamentals in **DOM manipulation, state manag
 
 ## 🔍 Project Summary
 
-The Visual Design Editor allows users to visually create UI layouts by adding, moving, resizing, and editing elements inside a canvas — similar to professional design tools.  
+The Visual Design Editor allows users to visually create UI layouts by adding, moving, resizing, and editing elements inside a canvas similar to professional design tools.  
 The entire system is built **without any frameworks or libraries**, focusing purely on core web fundamentals.
 
 ---
@@ -22,7 +22,7 @@ Instead of copying AI-generated code, AI was used as a **learning assistant**:
 - To debug issues step by step
 
 Every feature was implemented **after understanding the logic**, not by blind copy-paste.  
-During development, many bugs appeared — sometimes fixing one created another — which helped build strong debugging skills and confidence in handling real-world problems.
+During development, many bugs appeared sometimes fixing one created another which helped build strong debugging skills and confidence in handling real-world problems.
 
 ---
 
