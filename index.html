@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Design Tool</title>
+    <link rel="icon" type="image/x-icon" href="./img/figma-icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="editor-container">
+        <div class="toolbar">
+            <div class="toolbar-section">
+                <button id="addRectangle" class="tool-btn" title="Add Rectangle">
+                    <span>▭</span> Rectangle
+                </button>
+                <button id="addCircle" class="tool-btn" title="Add Circle">
+                    <span>●</span> Circle
+                </button>
+                <button id="addText" class="tool-btn" title="Add Text">
+                    <span>T</span> Text
+                </button>
+                <button id="addImage" class="tool-btn" title="Add Image">
+                    <span>🖼️</span> Image
+                </button>
+            </div>
+            
+            <div class="toolbar-section">
+                <button id="toggleGrid" class="tool-btn" title="Toggle Grid">
+                    <span>#</span> Grid
+                </button>
+                <button id="clearAll" class="tool-btn tool-btn-danger" title="Clear All">
+                    🗑️ Clear
+                </button>
+            </div>
+            
+            <div class="toolbar-section">
+                <button id="undo" class="tool-btn" title="Undo" disabled>
+                    <span>↶</span> Undo
+                </button>
+                <button id="redo" class="tool-btn" title="Redo" disabled>
+                    <span>↷</span> Redo
+                </button>
+            </div>
+            
+            <div class="toolbar-section">
+                <button id="saveLayout" class="tool-btn tool-btn-success" title="Save">
+                    💾 Save
+                </button>
+                <button id="exportJSON" class="tool-btn" title="Export JSON">
+                    📄 JSON
+                </button>
+                <button id="exportHTML" class="tool-btn" title="Export HTML">
+                    🌐 HTML
+                </button>
+            </div>
+            
+            <div class="toolbar-section">
+                <button id="themeToggle" class="tool-btn" title="Toggle Theme">
+                    🌙 Dark
+                </button>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="sidebar sidebar-left">
+                <div class="panel-header">
+                    📚 Layers
+                </div>
+                <div id="layersList" class="layers-list"></div>
+            </div>
+
+            <div class="canvas-wrapper">
+                <div class="canvas-container">
+                    <div id="canvas" class="canvas"></div>
+                    <div class="zoom-controls">
+                        <button class="zoom-btn" id="zoomOut" title="Zoom Out">−</button>
+                        <div class="zoom-level" id="zoomLevel">100%</div>
+                        <button class="zoom-btn" id="zoomIn" title="Zoom In">+</button>
+                        <button class="zoom-btn" id="zoomReset" title="Reset Zoom">⊙</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar sidebar-right">
+                <div class="panel-header">
+                    ⚙️ Properties
+                </div>
+                <div id="propertiesPanel" class="properties-panel">
+                    <div class="no-selection">
+                        <div class="no-selection-icon">🎨</div>
+                        <div>Select an element to edit its properties</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
